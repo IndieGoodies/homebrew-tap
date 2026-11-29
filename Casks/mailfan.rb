@@ -1,6 +1,6 @@
 cask "mailfan" do
-  version "1.1.1"
-  sha256 "fc2ea93d3dcc7b31522288d25c9d76e40d5ff48dd7c2a1a1b9cd227857e2662e"
+  version "1.1.2"
+  sha256 "25cb6f3901f4de1d7a28210b1f93c8a903d63bd935f822c9e44e443df3040ec6"
 
   url "https://github.com/IndieGoodies/Mailfan/releases/download/#{version}/Mailfan.dmg"
   name "Mailfan"
