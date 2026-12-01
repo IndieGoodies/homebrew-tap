@@ -1,6 +1,6 @@
 cask "coolbar" do
-  version "1.5.0"
-  sha256 "9b167193468b3d495895c7158d6789a56680cb4a84c49a56f8e1ff4beb4f130d"
+  version "1.6.0"
+  sha256 "c929c1fb1688af56460641a6bba122388dc2d3b3827de989a09cc8f89bde605b"
 
   url "https://github.com/IndieGoodies/Coolbar/releases/download/#{version}/Coolbar.dmg"
   name "Coolbar"
@@ -8,7 +8,7 @@ cask "coolbar" do
   homepage "https://indiegoodies.com/coolbar"
 
   auto_updates true
-  depends_on macos: :ventura
+  depends_on macos: :sequoia
 
   app "Coolbar.app"
 
