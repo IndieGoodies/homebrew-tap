@@ -1,6 +1,6 @@
 cask "savemode" do
-  version "1.0.3"
-  sha256 "dc1c38ad7780fa4654f79642bf1711273dbec4537e6905049d141651d740897b"
+  version "1.0.5"
+  sha256 "1e7efe1433b455b680af44641b1947171c2bff890f91fcfd14dca049be42f771"
 
   url "https://github.com/IndieGoodies/SaveMode/releases/download/#{version}/SaveMode.dmg"
   name "SaveMode"
