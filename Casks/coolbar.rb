@@ -1,6 +1,6 @@
 cask "coolbar" do
-  version "1.6.0"
-  sha256 "c929c1fb1688af56460641a6bba122388dc2d3b3827de989a09cc8f89bde605b"
+  version "1.6.1"
+  sha256 "11590677f3d9486e9130cc42820f819b1f950de0cf8048c371a93e93087688a0"
 
   url "https://github.com/IndieGoodies/Coolbar/releases/download/#{version}/Coolbar.dmg"
   name "Coolbar"
