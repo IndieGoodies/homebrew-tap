@@ -1,6 +1,6 @@
 cask "almighty" do
-  version "2.14.3"
-  sha256 "4673f9325be0da6f75b425a0ba00e21ea6c58853e331c7279b7e4f7338d7d319"
+  version "2.14.4"
+  sha256 "35df40155af9fb25fa949cebf315fd4c9005b6ace017c1eb059d39b1ae4d759b"
 
   url "https://github.com/IndieGoodies/Almighty/releases/download/#{version}/Almighty.dmg"
   name "Almighty"
