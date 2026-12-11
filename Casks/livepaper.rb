@@ -1,6 +1,6 @@
 cask "livepaper" do
-  version "1.0.0"
-  sha256 "45a7a009d0af910e469d682feea10df40915e9f5b9d8edf63e435220f17a7a17"
+  version "1.0.1"
+  sha256 "e6a54ceda7a27cc852037e8537582ebaef190cd1bf17ade4dab1b8753b010cac"
 
   url "https://github.com/onmyway133/livepaper/releases/download/#{version}/Livepaper.dmg"
   name "Livepaper"
