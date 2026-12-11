@@ -77,6 +77,16 @@ brew install indiegoodies/tap/dojo
 
 [github.com/IndieGoodies/Dojo](https://github.com/IndieGoodies/Dojo)
 
+### Livepaper
+
+Animated live wallpapers for your desktop. Free and open source.
+
+```sh
+brew install indiegoodies/tap/livepaper
+```
+
+[indiegoodies.com/livepaper](https://indiegoodies.com/livepaper)
+
 ### Cleana
 
 Cleaner for developer caches, build output, simulators and app leftovers.
