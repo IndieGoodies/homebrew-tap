@@ -1,6 +1,6 @@
 cask "turbo" do
-  version "1.0.3"
-  sha256 "5d9f076e79cca75798f9bd141c5d3217c43c9bf86bdb8e875d75e458a6a314be"
+  version "1.0.5"
+  sha256 "8b94f5512a2d1559e2211cdab1fb111412886af468d7d8eebf942f98e9c7f07e"
 
   url "https://github.com/IndieGoodies/Turbo/releases/download/#{version}/Turbo.dmg"
   name "Turbo"
