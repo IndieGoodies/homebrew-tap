@@ -1,6 +1,6 @@
 cask "typefu" do
-  version "1.2.4"
-  sha256 "68227aae6b18926a8ae086dbd6332df212f246b064a91dc69f869a74fe62de5e"
+  version "1.2.5"
+  sha256 "298ccf6ac3ce9c0c9c890e1561207257906d3ce7aaf6631bd96eb92bf8e83e88"
 
   url "https://github.com/IndieGoodies/Typefu/releases/download/#{version}/Typefu.dmg"
   name "Typefu"
