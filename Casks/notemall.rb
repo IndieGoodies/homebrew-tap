@@ -1,6 +1,6 @@
 cask "notemall" do
-  version "1.1.9"
-  sha256 "2188f902449f461409daf848fd81d657c6a41478f4382ce8cd603655736e18af"
+  version "1.2.0"
+  sha256 "982d42d3b2fffe0f5bcaf32c3a9c114047ca6d93dbfb3139dc77aeb341b6f06e"
 
   url "https://github.com/IndieGoodies/Notemall/releases/download/#{version}/Notemall.dmg"
   name "Notemall"
