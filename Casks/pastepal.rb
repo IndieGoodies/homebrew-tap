@@ -1,6 +1,6 @@
 cask "pastepal" do
-  version "2.22.9"
-  sha256 "d96ba7a307f383f3e6b79146ca74e48afeae7641ae39b2388c583bc863cb7184"
+  version "2.23.0"
+  sha256 "3ee07d3f22c795e0ad72a570b74751ad9ee203345c238511dd041bc89563ee6c"
 
   url "https://github.com/IndieGoodies/PastePal/releases/download/#{version}/PastePal.dmg"
   name "PastePal"
